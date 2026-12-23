@@ -1,0 +1,27 @@
+{
+  "name": "logo-3d",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build --base=./",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/jost": "^5.3.1",
+    "@pixi/3d": "^0.2.1",
+    "earcut": "^3.3.0",
+    "pixi.js": "^8.24.0",
+    "svg-pathdata": "^8.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}

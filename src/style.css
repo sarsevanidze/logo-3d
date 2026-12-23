@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 400 13px Jost, system-ui, sans-serif; }
+
+#hero {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 42%, #fbf9f5 0%, #f1eee8 45%, #e4ded3 100%);
+}
+canvas { display: block; touch-action: none; filter: drop-shadow(0 16px 14px rgb(70 52 30 / 0.2)); }
+
+.hint { position: absolute; left: 0; right: 0; bottom: 28px; margin: 0; padding: 0 16px; text-align: center;
+  letter-spacing: 0.14em; text-transform: uppercase; color: #8a847a; pointer-events: none; }
